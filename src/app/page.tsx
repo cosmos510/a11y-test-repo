@@ -8,13 +8,14 @@ export default function HomePage() {
       {/* Issue 1: Image sans alt text */}
       <section style={{ marginTop: '20px' }}>
         <h2>Issue 1: Missing alt text</h2>
-        <img src="/logo.png" width={100} height={100} />
+        <img src="/logo.png" alt="Logo de l'entreprise" width={100} height={100} />
       </section>
 
       {/* Issue 2: Input sans label associé */}
       <section style={{ marginTop: '20px' }}>
         <h2>Issue 2: Input without label</h2>
-        <input type="email" placeholder="Enter your email" />
+        <label htmlFor="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" />
       </section>
 
       {/* Issue 3: Bouton sans texte accessible */}
